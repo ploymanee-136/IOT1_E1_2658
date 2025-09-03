@@ -1,0 +1,14 @@
+services:
+  nodered:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mynodered
+    ports:
+      - "1880:1880"
+    volumes:
+      - nodered_data:/data
+    restart: always
+
+volumes:
+  nodered_data:
